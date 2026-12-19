@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--headless",
+        "--viewport-size",
+        "1280x800",
+        "--output-dir",
+        "/tmp/playwright-mcp-output"
+      ]
+    }
+  }
+}
